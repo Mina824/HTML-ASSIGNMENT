@@ -1,0 +1,125 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-color: antiquewhite;
+  color: maroon;
+  padding-top: 100px;
+}
+
+
+h1, h2, h3 {
+  color: black;
+}
+
+
+header {
+  background-color: antiquewhite;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 60px;
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+
+.logo img {
+  width: 120px;
+  height: auto;
+  display: block;
+}
+
+
+nav a {
+  text-decoration: none;
+  color: #000;
+  margin-left: 25px;
+  font-weight: 500;
+  transition: 0.2s;
+  padding: 6px 12px;
+  border: 1.5px solid transparent;
+  border-radius: 5px;
+}
+
+nav a:hover {
+  color: chocolate;
+  border-color: chocolate;
+  text-decoration: none;
+}
+
+
+.section {
+  padding: 60px 80px;
+  text-align: center;
+}
+
+
+.banner {
+  width: 80%;
+  height: auto;
+  margin: 20px 0;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+
+.product-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.product-container article {
+  width: 28%;
+  background-color: blanchedalmond;
+  padding: 20px;
+  margin: 10px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.product-container img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+.product-container p {
+  font-size: 0.9rem;
+}
+
+
+.map {
+  width: 40%;
+  height: auto;
+  margin-top: 20px;
+
+}
+
+
+footer {
+  text-align: center;
+  background-color: gainsboro;
+  padding: 20px;
+  font-size: 14px;
+  color: #555;
+  border-top: 2px solid #d2691e;
+}
+
+
+#home {
+  color: white;
+  padding: 50px 0;
+}
+
+
+#home p {
+  color: maroon;
+}
